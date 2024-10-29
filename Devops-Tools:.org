@@ -1,0 +1,10 @@
+1. Git-hub 
+2. Maven
+3. Sonarqube
+4. Jfrog Artifactory
+5. Jenkins CI-CD Tool
+6. Docker
+7. Kubernetes
+8. Terraform
+9. Prometheus monitoring 
+10. Service now Ticketing tool
